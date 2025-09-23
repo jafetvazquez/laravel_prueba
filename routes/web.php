@@ -2,7 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
+Route::get('/products', function () {
     //return view('welcome');
-    return "URL raiz...";
+    return view('products.index');
 });
